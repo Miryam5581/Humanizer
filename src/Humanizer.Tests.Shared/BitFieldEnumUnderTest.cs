@@ -22,7 +22,7 @@ namespace Humanizer.Tests
         [Display(Description = BitFlagEnumTestsResources.MemberWithMultipleWordDisplayAttribute)]
         DARK_GRAY = 2
     }
-
+    
     public class BitFlagEnumTestsResources
     {
         public const string None = "None";

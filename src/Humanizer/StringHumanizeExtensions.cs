@@ -25,6 +25,10 @@ namespace Humanizer
 
         private static string FromPascalCase(string input)
         {
+            var matches = PascalCaseWordPartsRegex.Matches(input);
+
+            if (matches.Count == 0)
+                return input;
             var result = string.Join(" ", PascalCaseWordPartsRegex
                 .Matches(input).Cast<Match>()
                 .Select(match => match.Value.ToCharArray().All(char.IsUpper) &&
